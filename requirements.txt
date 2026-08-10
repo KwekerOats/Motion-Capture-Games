@@ -1,0 +1,10 @@
+# Core dependencies for the pygame games and OpenCV motion-capture tools.
+pygame==2.6.1
+numpy==2.5.2
+opencv-python==5.0.0.93
+
+# Hardware-only dependencies (Raspberry Pi):
+#   "driving game.py" and mpu6050.py import RPi.GPIO and smbus. These require
+#   Raspberry Pi hardware (GPIO pins / I2C bus) and are not installable or
+#   usable on a standard x86 Cloud Agent VM. Install them only on a Pi:
+#     sudo apt-get install python3-smbus python3-rpi.gpio
