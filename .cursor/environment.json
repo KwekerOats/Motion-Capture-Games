@@ -1,0 +1,4 @@
+{
+  "name": "Motion-Capture-Games",
+  "install": "bash .cursor/install.sh"
+}
